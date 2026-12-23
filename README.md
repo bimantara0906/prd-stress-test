@@ -42,11 +42,11 @@ Clone or copy this folder into either your workspace skills directory (project-s
 
 - **Workspace (shared with your team via Git):**
   ```bash
-  git clone https://github.com/<your-username>/prd-stress-test.git .agents/skills/prd-stress-test
+  git clone https://github.com/bimantara0906/prd-stress-test.git .agents/skills/prd-stress-test
   ```
 - **Global (available across all projects):**
   ```bash
-  git clone https://github.com/<your-username>/prd-stress-test.git ~/.gemini/config/skills/prd-stress-test
+  git clone https://github.com/bimantara0906/prd-stress-test.git ~/.gemini/config/skills/prd-stress-test
   ```
 
 ### Other Agent Skills–Compatible Tools
