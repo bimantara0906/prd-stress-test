@@ -20,6 +20,7 @@ Instead of rewriting your document or giving vague feedback, it extracts require
 - **Produces a clear gate verdict:**
   - **Full Audit:** `Go`, `Conditional`, or `No-Go`
   - **Early-Stage Mode:** `Ready to Draft PRD` / `Ready to Draft Full Methodology` or `Needs Clarification`
+- **Follows up immediately with multiple-choice clarifications & recommended fixes:** Right after the audit report comes out, converts open `Blocker`/`Major` findings and `§7 Open Questions` into prioritized batches (3–5 questions at a time) of concrete multiple-choice options with a `(Recommended)` path and exact fix guidance — using interactive UI choices (e.g., `ask_question`) when available or lettered Markdown choices otherwise, then compiles a Decision & Fix Plan before optionally patching the document.
 
 ## Repository Structure
 
@@ -29,7 +30,8 @@ prd-stress-test/
 ├── references/
 │   ├── checklist.md                     # PRD rubric: canonical sections, 9 lenses, S1–S11, gate rules
 │   ├── research-methodology.md          # Research Methodology rubric: zero-touch guardrails, 9 lenses, M1–M10, gate rules
-│   └── report-template.md               # Structured audit report template (PRD & Research Methodology)
+│   ├── report-template.md               # Structured audit report template (PRD & Research Methodology)
+│   └── clarification-flow.md            # Post-audit multiple-choice clarification & recommended fix workflow
 └── examples/
     ├── sample-prd-ai-ticket-triage.md               # Realistic v0.9 B2B SaaS PRD with intentional gaps
     ├── prd-audit-ai-ticket-triage-20261223.md       # Full end-to-end PRD audit report output
@@ -87,6 +89,7 @@ Once installed, ask your agent to audit or stress-test a PRD or an academic rese
 
 - **If the source document is a file in a workspace/repo:** Saved as `prd-audit-<feature-name>-<YYYYMMDD>.md` (PRD Mode) or `method-audit-<topic-slug>-<YYYYMMDD>.md` (Research Methodology Mode) in the document's folder (or `docs/<name>/`).
 - **If pasted in chat or no workspace is active:** Returned directly in chat (unless you ask to save it to a file).
+- **Immediate post-audit clarifications:** Whenever open `Blocker`/`Major` findings or `§7 Open Questions` exist, immediately presents prioritized multiple-choice options (`(Recommended)` first + concrete fix instructions) in batches of 3–5, followed by a Decision & Fix Plan table once answered.
 - **Language:** Written in the same language you use in your prompt.
 
 ## When Not to Use
